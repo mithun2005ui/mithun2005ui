@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Mithun
 
-🎓 6th Semester BE Student
-💻 Full Stack Web Developer
-🧠 Interested in Prompt Engineering
+🎓 7th Semester BE Student
+💻 Data analyst
+
 
 ---
 
