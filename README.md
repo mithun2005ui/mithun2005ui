@@ -1,28 +1,39 @@
-# 👋 Hi, I'm Mithun
-
-🎓 7th Semester BE Student
-💻 Data analyst
-
-
----
-
 ## 🚀 About Me
 
-* 💡 Passionate about building modern and scalable web applications
-* 🌱 Currently learning **Prompt Engineering & AI tools**
-* 🎯 Goal: Become a **Full Stack + AI Engineer**
+👋 Hi, I'm **Mithun**, a final-year Information Science and Engineering student passionate about **Data Analytics** and transforming raw data into meaningful insights.
+
+* 📊 Aspiring **Data Analyst**
+* 🐍 Currently learning **Python, SQL, Pandas, NumPy, and Data Visualization**
+* 📈 Exploring **Power BI, Tableau, and Excel** for creating interactive dashboards
+* 💡 Interested in solving real-world business problems using data
+* 🌱 Continuously improving my analytical, problem-solving, and visualization skills
+* 🤝 Open to internships, collaborations, and opportunities in **Data Analytics**
 * ⚡ Dedicated to continuous learning and growth
 
 ---
 
 ## 🛠️ Tech Stack
 
+- 🐍 Python
+- 📊 Pandas
+- 🔢 NumPy
+- 📈 Matplotlib
+- 📉 Seaborn
+- 🗄️ SQL
+- 📊 Microsoft Excel
+- 📈 Power BI
+- 📋 Tableau
+- 📝 Jupyter Notebook
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🛠️ Git & GitHub
 ### 💻 Languages
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ### ⚙️ Backend & Tools
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
@@ -46,8 +57,11 @@
 
 ## 🧠 Currently Exploring
 
-* 🤖 Prompt Engineering
-* 🌐 Advanced Full Stack Development
+* 📊 Data Analytics
+* 🐍 Python for Data Analysis
+* 📈 SQL & Data Visualization
+* 📉 Power BI & Tableau
+* 📚 Statistics for Data Analytics
 
 ---
 
